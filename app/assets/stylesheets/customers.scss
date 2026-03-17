@@ -1,0 +1,86 @@
+.page-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 1.5rem 2rem;
+  border-bottom: 1px solid #e2e8f0;
+  margin-bottom: 2rem;
+
+  h1 { font-size: 1.75rem; font-weight: 600; margin: 0; }
+}
+
+.page-nav {
+  display: flex;
+  gap: 1rem;
+
+  .nav-link {
+    padding: 0.4rem 1rem;
+    background: #f1f5f9;
+    border-radius: 6px;
+    text-decoration: none;
+    color: #334155;
+    font-size: 0.9rem;
+    &:hover { background: #e2e8f0; }
+  }
+}
+
+.customer-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+  gap: 1.25rem;
+  padding: 0 2rem 2rem;
+}
+
+.customer-card {
+  display: flex;
+  gap: 1rem;
+  padding: 1.25rem;
+  background: #fff;
+  border: 1px solid #e2e8f0;
+  border-radius: 10px;
+  box-shadow: 0 1px 3px rgba(0,0,0,0.06);
+}
+
+.customer-img {
+  width: 72px;
+  height: 72px;
+  border-radius: 50%;
+  object-fit: cover;
+  flex-shrink: 0;
+}
+
+.customer-img-placeholder {
+  width: 72px;
+  height: 72px;
+  border-radius: 50%;
+  background: #6366f1;
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.75rem;
+  font-weight: 600;
+  flex-shrink: 0;
+}
+
+.customer-name {
+  font-size: 1.1rem;
+  font-weight: 600;
+  margin: 0 0 0.5rem;
+}
+
+.customer-detail {
+  font-size: 0.875rem;
+  color: #475569;
+  margin: 0.25rem 0;
+  .detail-label { font-weight: 500; color: #1e293b; }
+}
+
+.missing-email { color: #dc2626; font-style: italic; }
+
+.empty-state {
+  text-align: center;
+  color: #64748b;
+  padding: 3rem;
+  font-size: 1.1rem;
+}

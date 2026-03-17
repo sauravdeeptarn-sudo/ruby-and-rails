@@ -1,0 +1,11 @@
+<div class="page-header">
+  <h1>All Customers</h1>
+  <nav class="page-nav">
+    <%= link_to "Alphabetized", alphabetized_customers_path, class: "nav-link" %>
+    <%= link_to "Missing Email", missing_email_customers_path, class: "nav-link" %>
+  </nav>
+</div>
+
+<div class="customer-list">
+  <%= render @customers %>
+</div>
